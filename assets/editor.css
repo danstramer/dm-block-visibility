@@ -1,0 +1,49 @@
+.editor-styles-wrapper .dmd-bv-excluded-editor-block {
+    position: relative !important;
+    outline: 3px solid #dc2626 !important;
+    outline-offset: -3px !important;
+}
+.editor-styles-wrapper .dmd-bv-excluded-editor-block::before {
+    content: "Not rendered on front end";
+    position: absolute !important;
+    top: 3px !important;
+    inset-inline-start: 3px !important;
+    z-index: 30;
+    display: block !important;
+    width: max-content;
+    max-width: calc(100% - 12px);
+    margin: 0 !important;
+    padding: 6px 10px !important;
+    background: #dc2626 !important;
+    color: #fff !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+    pointer-events: none;
+}
+.block-editor-list-view-leaf.dmd-bv-excluded-list-row:not(.is-selected) > td {
+    background: #fee2e2 !important;
+}
+.block-editor-list-view-leaf.dmd-bv-excluded-list-row:not(.is-selected)
+    .block-editor-list-view-block-select-button {
+    color: #991b1b !important;
+}
+.block-editor-list-view-leaf.dmd-bv-excluded-list-row > td:first-child {
+    box-shadow: inset 3px 0 0 #dc2626;
+}
+.dmd-bv-excluded-list-badge {
+    display: inline-block;
+    flex-shrink: 0;
+    margin-inline-start: 6px;
+    padding: 1px 5px;
+    background: #dc2626;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1.6;
+    pointer-events: none;
+}
