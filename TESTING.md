@@ -20,7 +20,6 @@ The Node.js checks cover exact class matching, whitespace, existing wrapper clas
 6. Add and remove the class while List View is open; expand and collapse nested rows. Check that indicators follow the current block state without duplication.
 7. Check the editor canvas both with an iframe and without one where supported. Check a right-to-left page.
 8. Check the block types, themes, and editor plugins used on the target site.
-9. If migrating an old theme snippet, remove its loader before deleting its file, reload the editor, and confirm only the plugin’s indicators remain.
-10. Deactivate the plugin and confirm that marked sections render again after cache clearing. Reactivate to restore exclusion.
+9. Deactivate the plugin and confirm that marked sections render again after cache clearing. Reactivate to restore exclusion.
 
 The packaging checks are not a claim of testing against every supported WordPress/PHP combination. Record the versions you actually use when reporting issues or results.

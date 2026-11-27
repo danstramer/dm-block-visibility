@@ -15,6 +15,12 @@ By [DM Design](https://www.dmdesign.co.il/) · GPL-2.0-or-later · Version 1.0.0
 - Work independently of the active theme, with no settings page or build step.
 - Load editor assets only in the editor, with no front-end CSS or JavaScript.
 
+## Screenshots
+
+![WordPress block editor showing an excluded section with a red outline and a Not rendered on front end label, alongside its Excluded badge in List View.](docs/screenshots/editor-excluded-section.png)
+
+Marked sections remain visible in the editor, with a red outline and an exclusion label. List View also highlights them with an **Excluded** badge.
+
 ## Requirements
 
 - WordPress 6.3 or newer.
@@ -51,23 +57,6 @@ existing-class exclude-frontend
 The marked block remains in the editor and saved page content, but is omitted when WordPress renders it on the front end. Marking an outer section also excludes its nested content. Remove the class and update the page to publish the section again.
 
 The plugin checks the exact `exclude-frontend` class. Other hiding classes, responsive visibility settings, and a class placed only on raw HTML inside a Custom HTML block are not handled.
-
-## Migrating from a theme snippet
-
-If you already load the earlier exclusion code through your theme:
-
-1. Upload and activate this plugin.
-2. Remove the old exclusion file’s `require_once` line from the child theme’s `functions.php`, or deactivate the equivalent Code Snippets entry.
-3. Only after removing the loader, delete the old exclusion PHP file from `inc/` if it is no longer used elsewhere.
-4. Clear caches and reload the editor.
-
-For example, remove this loader if present:
-
-```php
-require_once get_stylesheet_directory() . '/inc/dmd-excluded-sections.php';
-```
-
-Existing blocks using `exclude-frontend` need no changes. Avoid leaving both implementations active, as editor indicators can overlap.
 
 ## Scope and limitations
 
