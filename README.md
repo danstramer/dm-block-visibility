@@ -17,7 +17,7 @@ By [DM Design](https://www.dmdesign.co.il/) · GPL-2.0-or-later · Version 1.0.0
 
 ## Screenshots
 
-![Illustrative demo of the WordPress block editor showing an excluded section with a red outline and a Not rendered on front end label, alongside its Excluded badge in List View.](docs/screenshots/editor-excluded-section.png)
+![Illustrative demo of the WordPress block editor showing an excluded section with a red outline and a Not rendered on front end label, alongside its Excluded badge in List View.](docs/screenshots/neutral-promotion-demo.png)
 
 Illustrative demo with generic content. Marked sections remain visible in the editor, with a red outline and an exclusion label. List View also highlights them with an **Excluded** badge.
 
